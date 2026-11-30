@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-11-16 04:41+0000\n"
-"PO-Revision-Date: 2026-11-16 23:53\n"
+"POT-Creation-Date: 2026-11-30 06:04+0000\n"
+"PO-Revision-Date: 2026-11-30 06:07\n"
 "Last-Translator: \n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
@@ -265,6 +265,6 @@ msgstr "Un supliment care îmbunătățește accesul și utilizarea editorului a
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
-msgid "* NVDA 2026.3 or later is required."
+msgid "* NVDA 2026.3.2 or later is required."
 msgstr ""
 
