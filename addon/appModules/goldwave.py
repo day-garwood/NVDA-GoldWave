@@ -4,19 +4,20 @@
 # Functionality is based on JFW scripts for Goldwave by Jim Grimsby, Jr.
 
 from typing import ClassVar
-import appModuleHandler
+
+import addonHandler
 import api
-import scriptHandler
-import inputCore
+import appModuleHandler
 import controlTypes
+import inputCore
+import scriptHandler
+import ui
+from logHandler import log
+from NVDAObjects import NVDAObject
 from NVDAObjects.IAccessible import IAccessible
 
 # Various buttons and numeric edit fields.
-from NVDAObjects.window import Window, DisplayModelEditableText, edit
-from NVDAObjects import NVDAObject
-from logHandler import log
-import ui
-import addonHandler
+from NVDAObjects.window import DisplayModelEditableText, Window, edit
 
 addonHandler.initTranslation()
 
