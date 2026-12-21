@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-14 12:21+0000\n"
-"PO-Revision-Date: 2026-12-14 12:22\n"
+"POT-Creation-Date: 2026-12-21 03:53+0000\n"
+"PO-Revision-Date: 2026-12-21 03:55\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -17,234 +17,234 @@ msgstr ""
 "X-Crowdin-File: goldwave.pot\n"
 "X-Crowdin-File-ID: 180\n"
 
-#: addon\appModules\goldwave.py:38
+#: addon\appModules\goldwave.py:39
 msgid "This is GoldWave's sound window. You can use GoldWave commands to listen to and edit sound files. See GoldWave help for details."
 msgstr "Ceci est la fenêtre audio de Goldwave. Vous pouvez utiliser les commandes de GoldWave pour écouter et éditer des fichiers audio. Consultez l'aide de GoldWave."
 
 #. Translators: Presented when audio track position information can not be located.
-#: addon\appModules\goldwave.py:90
+#: addon\appModules\goldwave.py:91
 msgid "Track position not available"
 msgstr "Position de la piste non disponible"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:120
+#: addon\appModules\goldwave.py:121
 msgid "Channel information unavailable"
 msgstr "Information du canal indisponible"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:122
+#: addon\appModules\goldwave.py:123
 msgid "mono"
 msgstr ""
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:124
+#: addon\appModules\goldwave.py:125
 msgid "stereo"
 msgstr "stéréo"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:126
+#: addon\appModules\goldwave.py:127
 msgid "left"
 msgstr "gauche"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:128
+#: addon\appModules\goldwave.py:129
 msgid "right"
 msgstr "droit"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:130
+#: addon\appModules\goldwave.py:131
 msgid "center"
 msgstr "centre"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:132
+#: addon\appModules\goldwave.py:133
 msgid "low frequency"
 msgstr "basse fréquence"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:134
+#: addon\appModules\goldwave.py:135
 msgid "back left"
 msgstr "arrière gauche"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:136
+#: addon\appModules\goldwave.py:137
 msgid "back right"
 msgstr "arrière droit"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:138
+#: addon\appModules\goldwave.py:139
 msgid "side left"
 msgstr "côté gauche"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:140
+#: addon\appModules\goldwave.py:141
 msgid "side right"
 msgstr "côté droit"
 
 #. Translators: Presented when multiple channels are selected (GoldWave 6 and higher).
-#: addon\appModules\goldwave.py:142
+#: addon\appModules\goldwave.py:143
 msgid "Multiple channels selected"
 msgstr "Plusieurs canaux sélectionnés"
 
 #. Translators: Presented when all channels (3.1, 5.1, 7.1) are selected (GoldWave 6 and higher).
-#: addon\appModules\goldwave.py:144
+#: addon\appModules\goldwave.py:145
 msgid "All channels selected"
 msgstr "Tous les canaux sélectionnés"
 
-#: addon\appModules\goldwave.py:236
+#: addon\appModules\goldwave.py:237
 #, python-brace-format
 msgid "Start: {startMarkerPos}"
 msgstr "Début : {startMarkerPos}"
 
-#: addon\appModules\goldwave.py:249
+#: addon\appModules\goldwave.py:250
 #, python-brace-format
 msgid "Finish: {finishMarkerPos}"
 msgstr "Fin : {finishMarkerPos}"
 
 #. Translators: Presented when selected audio is playing.
-#: addon\appModules\goldwave.py:258
+#: addon\appModules\goldwave.py:259
 msgid "Play selection"
 msgstr "Jouer la sélection"
 
 #. Translators: Presented when all parts of the audio track is selected.
-#: addon\appModules\goldwave.py:264
+#: addon\appModules\goldwave.py:265
 msgid "Select All"
 msgstr "Sélectionner Tout"
 
 #. Translators: A message in GoldWave when an audio cue is dropped at the current audio position.
-#: addon\appModules\goldwave.py:270
+#: addon\appModules\goldwave.py:271
 msgid "Cue"
 msgstr "Point de repère"
 
 #. Translators: Presented when audio cue is dropped at the start marker position.
-#: addon\appModules\goldwave.py:276
+#: addon\appModules\goldwave.py:277
 msgid "Cue dropped at start marker"
 msgstr "Point de repère posé au marqueur de début"
 
 #. Translators: Presented when an audio cue is dropped at the finish marker position.
-#: addon\appModules\goldwave.py:282
+#: addon\appModules\goldwave.py:283
 msgid "Cue dropped at finish marker"
 msgstr "Point de repère posé au marqueur de fin"
 
 #. Translators: Presented when the start marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:288
+#: addon\appModules\goldwave.py:289
 msgid "Start marker at next cue"
 msgstr "Marqueur de début au point de repère suivant"
 
 #. Translators: Presented when the start marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:294
+#: addon\appModules\goldwave.py:295
 msgid "Start marker at previous cue"
 msgstr "Marqueur de début au point de repère précédent"
 
 #. Translators: Presented when the finish marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:300
+#: addon\appModules\goldwave.py:301
 msgid "Finish marker at next cue"
 msgstr "Marqueur de fin au point de repère suivant"
 
 #. Translators: Presented when the start marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:306
+#: addon\appModules\goldwave.py:307
 msgid "Finish marker at previous cue"
 msgstr "Marqueur de fin au point de repère précédent"
 
 #. Translators: Presented when audio selection is deleted.
-#: addon\appModules\goldwave.py:313
+#: addon\appModules\goldwave.py:314
 msgid "deleted"
 msgstr "supprimé"
 
 #. Translators: Presented when a track is playing in Goldwave.
-#: addon\appModules\goldwave.py:321
+#: addon\appModules\goldwave.py:322
 msgid "play"
 msgstr "lire"
 
 #. Translators: Presented when a track is rewinding in Goldwave.
-#: addon\appModules\goldwave.py:327
+#: addon\appModules\goldwave.py:328
 msgid "rewind"
 msgstr "reculer"
 
 #. Translators: Presented when fast forwarding a track in Goldwave.
-#: addon\appModules\goldwave.py:333
+#: addon\appModules\goldwave.py:334
 msgid "fast forward"
 msgstr "avance rapide"
 
 #. Translators: Presented when pausing a track in Goldwave.
-#: addon\appModules\goldwave.py:339
+#: addon\appModules\goldwave.py:340
 msgid "pause"
 msgstr ""
 
 #. Translators: Presented when stopping a track in in Goldwave.
-#: addon\appModules\goldwave.py:345
+#: addon\appModules\goldwave.py:346
 msgid "stop"
 msgstr "arrêter"
 
 #. Translators: Presented when starting recording in Goldwave.
-#: addon\appModules\goldwave.py:351
+#: addon\appModules\goldwave.py:352
 msgid "record"
 msgstr "enregistrer"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:357
+#: addon\appModules\goldwave.py:358
 msgid "Announces the current audio position in seconds."
 msgstr "Annonce la position audio actuelle en secondes."
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:367
+#: addon\appModules\goldwave.py:368
 msgid "Announces a summary on audio selection info such as selection duration."
 msgstr "Annonce un résumé des infos de sélection audio telles que la durée de la sélection."
 
-#: addon\appModules\goldwave.py:379
+#: addon\appModules\goldwave.py:380
 msgid "Unable to obtain audio selection summary. Please close and reopen the audio track."
 msgstr "Impossible d'obtenir le résumé de la sélection audio. Veuillez fermer et rouvrir la piste audio."
 
 #. Translators: The audio selection summary message (example output: "0.00 to 1.00 (1.00)").
-#: addon\appModules\goldwave.py:384
+#: addon\appModules\goldwave.py:385
 #, python-brace-format
 msgid "{audioSelectionStart} to {audioSelectionEnd} {audioSelectionLength}"
 msgstr "{audioSelectionStart} à {audioSelectionEnd} {audioSelectionLength}"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:395
+#: addon\appModules\goldwave.py:396
 msgid "Announces total length of the audio track."
 msgstr "Annonce la longueur totale de la piste audio."
 
 #. Translators: Presented when there is no track length information.
-#: addon\appModules\goldwave.py:403
+#: addon\appModules\goldwave.py:404
 msgid "Track length is unavailable. Please close and reopen the audio track."
 msgstr "La longueur de la piste n'est pas disponible. Veuillez fermer et rouvrir la piste audio."
 
-#: addon\appModules\goldwave.py:405
+#: addon\appModules\goldwave.py:406
 #, python-brace-format
 msgid "Track length: {trackLength}"
 msgstr "Longueur de la piste : {trackLength}"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:409
+#: addon\appModules\goldwave.py:410
 msgid "Announces remaining length of the audio track."
 msgstr "annonce la longueur totale de la piste audio."
 
 #. Translators: An error message presented when remaining time cannot be anounced.
-#: addon\appModules\goldwave.py:417
+#: addon\appModules\goldwave.py:418
 msgid "Cannot tell you remaining time for the current track"
 msgstr "Impossible de vous annoncer le temps restant pour la piste actuelle"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:430
+#: addon\appModules\goldwave.py:431
 msgid "Announces the audio channel you are editing."
 msgstr "Annonce le canal audio en cours d'édition."
 
 #. Translators: Presented to indicate the selected channel for the track
 #. (example output: "Selected channel: mono").
-#: addon\appModules\goldwave.py:444
+#: addon\appModules\goldwave.py:445
 #, python-brace-format
 msgid "Selected channel: {audioChannel}"
 msgstr "Canal sélectionné : {audioChannel}"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:455
+#: addon\appModules\goldwave.py:456
 msgid "Announces audio zoom level."
 msgstr "Annonce le niveau de zoom audio."
 
 #. Translators: Presented to indicate audio selection zoom level (example output: "Zoom level: 10.000").
-#: addon\appModules\goldwave.py:461
+#: addon\appModules\goldwave.py:462
 #, python-brace-format
 msgid "Zoom level: {zoomLevel}"
 msgstr "Niveau de zoom : {zoomLevel}"

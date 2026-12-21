@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-14 12:21+0000\n"
-"PO-Revision-Date: 2026-12-14 12:23\n"
+"POT-Creation-Date: 2026-12-21 03:53+0000\n"
+"PO-Revision-Date: 2026-12-21 03:55\n"
 "Last-Translator: \n"
 "Language-Team: Nepali\n"
 "Language: ne_NP\n"
@@ -17,234 +17,234 @@ msgstr ""
 "X-Crowdin-File: goldwave.pot\n"
 "X-Crowdin-File-ID: 180\n"
 
-#: addon\appModules\goldwave.py:38
+#: addon\appModules\goldwave.py:39
 msgid "This is GoldWave's sound window. You can use GoldWave commands to listen to and edit sound files. See GoldWave help for details."
 msgstr ""
 
 #. Translators: Presented when audio track position information can not be located.
-#: addon\appModules\goldwave.py:90
+#: addon\appModules\goldwave.py:91
 msgid "Track position not available"
 msgstr "धुन सूचना उपलब्ध छैन ।"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:120
+#: addon\appModules\goldwave.py:121
 msgid "Channel information unavailable"
 msgstr "मार्ग सूचना उपलब्ध छैन ।"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:122
+#: addon\appModules\goldwave.py:123
 msgid "mono"
 msgstr "एकल"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:124
+#: addon\appModules\goldwave.py:125
 msgid "stereo"
 msgstr "दोपाटे"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:126
+#: addon\appModules\goldwave.py:127
 msgid "left"
 msgstr "वायाँ"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:128
+#: addon\appModules\goldwave.py:129
 msgid "right"
 msgstr "दायाँ"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:130
+#: addon\appModules\goldwave.py:131
 msgid "center"
 msgstr "केन्द्र"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:132
+#: addon\appModules\goldwave.py:133
 msgid "low frequency"
 msgstr "न्युन आवृति"
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:134
+#: addon\appModules\goldwave.py:135
 msgid "back left"
 msgstr "वायाँ पृष्ठ "
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:136
+#: addon\appModules\goldwave.py:137
 msgid "back right"
 msgstr "दायाँ पृष्ठ "
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:138
+#: addon\appModules\goldwave.py:139
 msgid "side left"
 msgstr "वायाँ किनारा "
 
 #. Translators: One of the channel values when editing audio track in Goldwave.
-#: addon\appModules\goldwave.py:140
+#: addon\appModules\goldwave.py:141
 msgid "side right"
 msgstr "दायाँ किनारा "
 
 #. Translators: Presented when multiple channels are selected (GoldWave 6 and higher).
-#: addon\appModules\goldwave.py:142
+#: addon\appModules\goldwave.py:143
 msgid "Multiple channels selected"
 msgstr "बहु च्यानललाइ चयन गरियो"
 
 #. Translators: Presented when all channels (3.1, 5.1, 7.1) are selected (GoldWave 6 and higher).
-#: addon\appModules\goldwave.py:144
+#: addon\appModules\goldwave.py:145
 msgid "All channels selected"
 msgstr "सबै च्यानेलहरु चयनित"
 
-#: addon\appModules\goldwave.py:236
+#: addon\appModules\goldwave.py:237
 #, python-brace-format
 msgid "Start: {startMarkerPos}"
 msgstr "थालनी: {startMarkerPos}"
 
-#: addon\appModules\goldwave.py:249
+#: addon\appModules\goldwave.py:250
 #, python-brace-format
 msgid "Finish: {finishMarkerPos}"
 msgstr "समाप्त : {finishMarkerPos}"
 
 #. Translators: Presented when selected audio is playing.
-#: addon\appModules\goldwave.py:258
+#: addon\appModules\goldwave.py:259
 msgid "Play selection"
 msgstr "चयनलाई बजाउ "
 
 #. Translators: Presented when all parts of the audio track is selected.
-#: addon\appModules\goldwave.py:264
+#: addon\appModules\goldwave.py:265
 msgid "Select All"
 msgstr "सम्पूर्ण चयन "
 
 #. Translators: A message in GoldWave when an audio cue is dropped at the current audio position.
-#: addon\appModules\goldwave.py:270
+#: addon\appModules\goldwave.py:271
 msgid "Cue"
 msgstr "क्यु"
 
 #. Translators: Presented when audio cue is dropped at the start marker position.
-#: addon\appModules\goldwave.py:276
+#: addon\appModules\goldwave.py:277
 msgid "Cue dropped at start marker"
 msgstr "सुरुवात चिनोमा Cue राख्नेछ"
 
 #. Translators: Presented when an audio cue is dropped at the finish marker position.
-#: addon\appModules\goldwave.py:282
+#: addon\appModules\goldwave.py:283
 msgid "Cue dropped at finish marker"
 msgstr "समाप्ति चिनोमा Cue राख्नेछ"
 
 #. Translators: Presented when the start marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:288
+#: addon\appModules\goldwave.py:289
 msgid "Start marker at next cue"
 msgstr "अघिल्लो क्यु मा सुरु चिनो"
 
 #. Translators: Presented when the start marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:294
+#: addon\appModules\goldwave.py:295
 msgid "Start marker at previous cue"
 msgstr "पछिल्लो  क्यु मा सुरु चिनो"
 
 #. Translators: Presented when the finish marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:300
+#: addon\appModules\goldwave.py:301
 msgid "Finish marker at next cue"
 msgstr "अघिल्लो  क्यु मा समाप्ति चिनो"
 
 #. Translators: Presented when the start marker is moved to the next cue position.
-#: addon\appModules\goldwave.py:306
+#: addon\appModules\goldwave.py:307
 msgid "Finish marker at previous cue"
 msgstr "पछिल्लो  क्यु मा समाप्ति चिनो"
 
 #. Translators: Presented when audio selection is deleted.
-#: addon\appModules\goldwave.py:313
+#: addon\appModules\goldwave.py:314
 msgid "deleted"
 msgstr "मेटिएको "
 
 #. Translators: Presented when a track is playing in Goldwave.
-#: addon\appModules\goldwave.py:321
+#: addon\appModules\goldwave.py:322
 msgid "play"
 msgstr "बजाउ"
 
 #. Translators: Presented when a track is rewinding in Goldwave.
-#: addon\appModules\goldwave.py:327
+#: addon\appModules\goldwave.py:328
 msgid "rewind"
 msgstr "पश्चगमन"
 
 #. Translators: Presented when fast forwarding a track in Goldwave.
-#: addon\appModules\goldwave.py:333
+#: addon\appModules\goldwave.py:334
 msgid "fast forward"
 msgstr "तिब्र अग्रगमन"
 
 #. Translators: Presented when pausing a track in Goldwave.
-#: addon\appModules\goldwave.py:339
+#: addon\appModules\goldwave.py:340
 msgid "pause"
 msgstr "क्षणीक विश्राम"
 
 #. Translators: Presented when stopping a track in in Goldwave.
-#: addon\appModules\goldwave.py:345
+#: addon\appModules\goldwave.py:346
 msgid "stop"
 msgstr "विश्राम"
 
 #. Translators: Presented when starting recording in Goldwave.
-#: addon\appModules\goldwave.py:351
+#: addon\appModules\goldwave.py:352
 msgid "record"
 msgstr "अभिलेखन"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:357
+#: addon\appModules\goldwave.py:358
 msgid "Announces the current audio position in seconds."
 msgstr "चालू श्रवण स्थानलाई सेकेण्डमा बताउछ ।"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:367
+#: addon\appModules\goldwave.py:368
 msgid "Announces a summary on audio selection info such as selection duration."
 msgstr "श्रवण चयन शारांस सम्बन्धी जानकारी दिन्छ जस्तै चयन समय आदी ।"
 
-#: addon\appModules\goldwave.py:379
+#: addon\appModules\goldwave.py:380
 msgid "Unable to obtain audio selection summary. Please close and reopen the audio track."
 msgstr "चयनित श्रवण सारांस प्राप्त गर्न सकिएन ।. कृपया श्रवण धुनलाई बन्द गरेर फेरी खोल्नु होस् ।"
 
 #. Translators: The audio selection summary message (example output: "0.00 to 1.00 (1.00)").
-#: addon\appModules\goldwave.py:384
+#: addon\appModules\goldwave.py:385
 #, python-brace-format
 msgid "{audioSelectionStart} to {audioSelectionEnd} {audioSelectionLength}"
 msgstr "{audioSelectionStart} देखि {audioSelectionEnd} {audioSelectionLength}"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:395
+#: addon\appModules\goldwave.py:396
 msgid "Announces total length of the audio track."
 msgstr "श्रवण ट्याकको सम्पूर्ण लम्बाइ बताउँछ ।"
 
 #. Translators: Presented when there is no track length information.
-#: addon\appModules\goldwave.py:403
+#: addon\appModules\goldwave.py:404
 msgid "Track length is unavailable. Please close and reopen the audio track."
 msgstr "धुनको लम्बाई उपलब्ध छैन । कृपया श्रवण धुनलाई बन्द गरेर फेरी खोल्नु होस् ।"
 
-#: addon\appModules\goldwave.py:405
+#: addon\appModules\goldwave.py:406
 #, python-brace-format
 msgid "Track length: {trackLength}"
 msgstr "ट्याक लम्बाई : {trackLength}"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:409
+#: addon\appModules\goldwave.py:410
 msgid "Announces remaining length of the audio track."
 msgstr ""
 
 #. Translators: An error message presented when remaining time cannot be anounced.
-#: addon\appModules\goldwave.py:417
+#: addon\appModules\goldwave.py:418
 msgid "Cannot tell you remaining time for the current track"
 msgstr "चालू धुनको बाकि समय बताउन सकिदेन ।"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:430
+#: addon\appModules\goldwave.py:431
 msgid "Announces the audio channel you are editing."
 msgstr "तपाइले सम्पादन गर्दै गरेको श्रवण मार्ग बताउने छ ।."
 
 #. Translators: Presented to indicate the selected channel for the track
 #. (example output: "Selected channel: mono").
-#: addon\appModules\goldwave.py:444
+#: addon\appModules\goldwave.py:445
 #, python-brace-format
 msgid "Selected channel: {audioChannel}"
 msgstr "चयनित मार्ग : {audioChannel}"
 
 #. Translators: Input help mode message for a Goldwave command.
-#: addon\appModules\goldwave.py:455
+#: addon\appModules\goldwave.py:456
 msgid "Announces audio zoom level."
 msgstr "श्रवण अभिवर्धन स्तर बताउने छ ।"
 
 #. Translators: Presented to indicate audio selection zoom level (example output: "Zoom level: 10.000").
-#: addon\appModules\goldwave.py:461
+#: addon\appModules\goldwave.py:462
 #, python-brace-format
 msgid "Zoom level: {zoomLevel}"
 msgstr "अभिवर्धन स्तर : {zoomLevel}"
