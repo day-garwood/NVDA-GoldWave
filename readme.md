@@ -2,7 +2,7 @@
 
 * Authors: Joseph Lee, Day Garwood, NVDA contributors.
 
-This app module enhances access and usage of GoldWave audio editor.
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## Shortcuts
 
