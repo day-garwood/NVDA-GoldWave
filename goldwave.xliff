@@ -1,12 +1,12 @@
 <?xml version="1.0"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
-<file id="readme.md" original="https://raw.githubusercontent.com/day-garwood/NVDA-GoldWave/1b242124ba6e853a8179b153691aff9223d91893/readme.md">
+<file id="readme.md" original="https://raw.githubusercontent.com/day-garwood/NVDA-GoldWave/c36cdab8457a70259ccd7e2b930b00c602e03619/readme.md">
 <skeleton>
 # $(ID:1757977b-ae12-47dc-981a-f051e1b92412)
 
 * $(ID:8b8e4caf-5d20-48c4-9d8f-c2d0fc7e4442)
 
-$(ID:a0aaa0d8-b7bc-42cb-a8c9-13e9bc936a4f)
+$(ID:c51ebe8e-ac39-4dbb-aecd-980d726e4333)
 
 ## $(ID:87bcc57a-4963-49d1-bb28-76fe69363cd8)
 
@@ -46,12 +46,12 @@ $(ID:03aa8054-c947-418c-b6bb-7af9917536fe)
 <source>Authors: Joseph Lee, Day Garwood, NVDA contributors.</source>
 </segment>
 </unit>
-<unit id="a0aaa0d8-b7bc-42cb-a8c9-13e9bc936a4f">
+<unit id="c51ebe8e-ac39-4dbb-aecd-980d726e4333">
 <notes>
 <note appliesTo="source">line: 6</note>
 </notes>
 <segment>
-<source>This app module enhances access and usage of GoldWave audio editor.</source>
+<source>This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.</source>
 </segment>
 </unit>
 <unit id="87bcc57a-4963-49d1-bb28-76fe69363cd8">
