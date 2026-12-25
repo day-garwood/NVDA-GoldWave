@@ -2,7 +2,7 @@
 
 * Автори: Joseph Lee, други сътрудници на NVDA.
 
-Тази добавка за NVDA подобрява достъпността и ползваемостта на звуковия редактор GoldWave.
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## Клавишни комбинации
 

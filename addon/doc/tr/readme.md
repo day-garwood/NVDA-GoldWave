@@ -2,7 +2,7 @@
 
 * Yazarlar: Joseph Lee, Day Garwood, NVDA'ya katkıda bulunanlar.
 
-Bu uygulama modülü GoldWave ses düzenleyicisine erişimi ve kullanımını geliştirir.
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## Kısayollar
 

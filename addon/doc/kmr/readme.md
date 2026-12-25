@@ -2,7 +2,7 @@
 
 * Nivîskar: Joseph Lee, Day Garwood, beşdarên NVDA.
 
-Ev modula sepanê gihîştin û karanîna edîtorê dengî yê GoldWave zêde dike.
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## Kurterê
 

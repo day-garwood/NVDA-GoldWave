@@ -2,7 +2,7 @@
 
 * Авторы: Joseph Lee, Day Garwood, участники сообщества NVDA.
 
-Этот модуль приложения улучшает доступность и использование звукового редактора GoldWave.
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## Горячие клавиши
 

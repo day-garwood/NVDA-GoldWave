@@ -2,7 +2,7 @@
 
 * 作者：Joseph Lee、Day Garwood 及 NVDA 贡献者。
 
-此插件可增强 GoldWave 音频编辑器的无障碍访问与使用体验。
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## 快捷键 ##
 

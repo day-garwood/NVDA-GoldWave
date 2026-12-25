@@ -2,7 +2,7 @@
 
 * 개발자: 이성원 (Joseph Lee) 외 NVDA 공헌자들.
 
-본 앱마주얼을 설치하여 골드웨이브를 더 손쉽게 사용하실 수 있습니다.
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## 단추키
 

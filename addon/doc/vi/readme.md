@@ -2,7 +2,7 @@
 
 * Tác giả: Joseph Lee, Day Garwood, NVDA contributors.
 
-Mô-đun ứng dụng này giúp tăng cường khả năng truy cập và sử dụng trình chỉnh sửa âm thanh GoldWave.
+This app module enhances access and usage of GoldWave audio editor. For more information about GoldWave audio editor, visit www.goldwave.com.
 
 ## Phím tắt
 
